@@ -14,11 +14,20 @@
 - Thư viện: `pygame` (đã khai báo trong `requirements.txt`)
 
 **Cài đặt**
-Từ thư mục gốc project, cài dependencies:
+- Sao chép (clone) repository về máy của bạn:
 
-```powershell
+```bash
+git clone https://github.com/Dnhat1129/23020129_CaroAI.git
+cd 23020129_CaroAI
+```
+
+- Cài dependencies:
+
+```bash
 python -m pip install -r requirements.txt
 ```
+
+Ghi chú: trên Linux/macOS bạn có thể dùng `python3` thay cho `python` nếu cần.
 
 **Chạy ứng dụng**
 
